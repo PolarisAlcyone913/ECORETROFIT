@@ -342,7 +342,7 @@ https://www.weather.gov/media/lzk/DGT/DGT_LZK_12182026.pdf
 U.S. Drought Monitor — December 22 data, released December 24, 2026  
 https://droughtmonitor.unl.edu/services/data/summary/html/usdm_summary_20261222.html
 
-NOAA — Arkansas State Climate Summary  
+North Carolina Institute for Climate Studies, NC State University — 2025 State Climate Summaries for the United States: Arkansas (Stevens et al., 2026)  
 https://statesummaries.ncics.org/chapter/ar/
 
 **French demonstrations and heat recovery**
