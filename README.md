@@ -1,5 +1,9 @@
 # 🌻 ECORETROFIT — THE HUMAN PROJECT
 
+![Conceptual ECORETROFIT illustration dated December 29, 2026](ECORETROFIT-2026-12-29.png)
+
+*Conceptual illustration; not a built site.*
+
 ## Terraform Earth First
 
 ### A proposal for regenerative infrastructure, drought resilience and distributed stewardship
