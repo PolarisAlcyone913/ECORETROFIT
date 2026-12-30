@@ -381,3 +381,11 @@ https://www.fws.gov/library/collections/bird-friendly-building-toolkit
 
 U.S. Fish and Wildlife Service — Nationwide avoidance and minimization measures for birds  
 https://www.fws.gov/sites/default/files/documents/2024-07/nationwide_avoidance_minimization_measures_birds_0.pdf
+
+---
+
+## Dated working plan
+
+[ECORETROFIT: Modular Community and Data-Center Retrofit Plan — December 29, 2026](ECORETROFIT-Modular-Plan-working-draft-2026-12-29-v3.md)
+
+This separate paper working draft has not been tested and is not an installation guide. The founding proposal above remains unchanged.
